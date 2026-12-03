@@ -1,0 +1,61 @@
+
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# IDE and Editor
+.vscode/
+.idea/
+
+# Environment Variables and Secrets
+.env
+.env.*
+!.env.example
+
+# Raw and Processed Datasets
+data/raw/*
+data/processed/*
+
+# Model Checkpoints and Saved Models
+models/checkpoints/*
+models/saved_models/*
+*.pth
+*.pt
+*.ckpt
+*.onnx
+
+# Generated Artifacts
+artifacts/preprocessing/*
+artifacts/configurations/*
+artifacts/predictions/*
+artifacts/evaluation/*
+
+# MLflow
+mlruns/
+mlartifacts/
+mlflow.db
+mlflow.db-shm
+mlflow.db-wal
+
+# TensorBoard
+runs/
+logs/
+
+# Generated Reports and Figures
+reports/figures/*
+
+# Temporary Files
+*.tmp
+*.log
+*.bak
+.DS_Store
+Thumbs.db
