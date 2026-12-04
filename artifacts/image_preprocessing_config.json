@@ -1,0 +1,12 @@
+{
+    "original_width": 200,
+    "original_height": 200,
+    "target_width": 128,
+    "target_height": 128,
+    "original_color_mode": "RGB",
+    "handcrafted_feature_color_mode": "Grayscale",
+    "cnn_input_color_mode": "RGB",
+    "normalization": "Rescale pixel values to [0, 1]",
+    "augmentation": "Training split only",
+    "random_state": 42
+}
