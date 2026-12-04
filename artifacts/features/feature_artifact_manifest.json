@@ -1,0 +1,35 @@
+{
+    "project": "SurfaceIQ",
+    "image_count": 1800,
+    "feature_types": {
+        "GLCM": {
+            "features_per_image": 48,
+            "format": "CSV",
+            "directory": "glcm"
+        },
+        "HOG": {
+            "features_per_image": 8100,
+            "format": "NPZ",
+            "directory": "hog"
+        },
+        "LBP": {
+            "features_per_image": 10,
+            "format": "CSV",
+            "directory": "lbp"
+        },
+        "CNN": {
+            "features_per_image": 576,
+            "format": "NPZ",
+            "model": "MobileNetV3-Small",
+            "weights": "ImageNet DEFAULT",
+            "frozen": true,
+            "directory": "cnn"
+        }
+    },
+    "dataset_splits": {
+        "Training": 1152,
+        "Validation": 288,
+        "Test": 360
+    },
+    "verification_status": "Passed"
+}
