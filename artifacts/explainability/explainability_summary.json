@@ -1,0 +1,39 @@
+{
+    "project": "SurfaceIQ",
+    "model_name": "MobileNetV3_Embeddings_SVM",
+    "explainability_split": "Validation",
+    "methods": [
+        "Permutation Importance",
+        "Image-Level Occlusion"
+    ],
+    "permutation_importance": {
+        "total_features": 576,
+        "positive_features": 0,
+        "zero_features": 572,
+        "negative_features": 4,
+        "maximum_importance": 0.0,
+        "minimum_importance": -0.0006945198046663271
+    },
+    "occlusion_analysis": {
+        "image_name": "patches_12.jpg",
+        "actual_class": "patches",
+        "predicted_class": "patches",
+        "prediction_correct": true,
+        "original_class_decision_score": 5.2944203988636485,
+        "grid_size": 7,
+        "total_regions": 49,
+        "positive_score_reductions": 14,
+        "maximum_score_reduction": 0.009816461469140059,
+        "minimum_score_reduction": -0.0018867505835622467,
+        "mean_score_reduction": -0.00013008352610051203
+    },
+    "interpretation": {
+        "permutation_importance": "Individual embedding features did not show meaningful positive permutation importance on the validation set.",
+        "occlusion_analysis": "The selected image retained its original predicted class after every individual region was masked.",
+        "limitations": [
+            "Permutation importance can be limited by correlated features and near-ceiling model performance.",
+            "Occlusion results describe changes in SVM decision scores, not class probabilities.",
+            "The occlusion analysis represents one correctly classified validation image and should not be generalized to every image."
+        ]
+    }
+}
